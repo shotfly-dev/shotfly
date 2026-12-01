@@ -1,0 +1,60 @@
+{
+  "name": "@shotfly/mcp",
+  "version": "0.3.0",
+  "description": "MCP server for Shotfly, the website screenshot API: give AI agents a take_screenshot tool. Failed captures, bot-challenge pages and blank pages are never billed.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "screenshot",
+    "website-screenshot",
+    "screenshot-api",
+    "ai-agents",
+    "shotfly"
+  ],
+  "homepage": "https://shotfly.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shotfly-dev/shotfly.git",
+    "directory": "mcp"
+  },
+  "bugs": {
+    "email": "support@shotfly.dev"
+  },
+  "license": "MIT",
+  "mcpName": "dev.shotfly/mcp",
+  "type": "module",
+  "bin": {
+    "shotfly-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist/index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsup",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.1"
+  }
+}

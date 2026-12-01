@@ -1,0 +1,23 @@
+{
+  "name": "shotfly",
+  "displayName": "Shotfly",
+  "version": "0.2.0",
+  "description": "Website screenshots for AI agents: the Shotfly skill and MCP server. Failed captures, bot challenges and blank pages are never billed.",
+  "author": {
+    "name": "Shotfly",
+    "email": "support@shotfly.dev",
+    "url": "https://shotfly.dev"
+  },
+  "homepage": "https://shotfly.dev/docs/skills",
+  "repository": "https://github.com/shotfly-dev/shotfly",
+  "license": "MIT",
+  "keywords": ["screenshot", "website-screenshot", "screenshot-api", "mcp", "link-preview"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Shotfly API key",
+      "description": "Secret key (sk_...) from https://shotfly.dev/dashboard/keys. There is a free plan. You can leave this empty and add it later.",
+      "sensitive": true
+    }
+  }
+}

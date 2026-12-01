@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.shotfly/mcp",
+  "title": "Shotfly",
+  "description": "Website screenshots for AI agents. Failed captures, bot challenges and blank pages are never billed.",
+  "websiteUrl": "https://shotfly.dev",
+  "repository": {
+    "url": "https://github.com/shotfly-dev/shotfly",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "version": "0.3.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@shotfly/mcp",
+      "version": "0.3.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SHOTFLY_API_KEY",
+          "description": "Shotfly secret key (sk_…) from https://shotfly.dev/dashboard/keys",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "SHOTFLY_API_URL",
+          "description": "API origin; leave unset for https://api.shotfly.dev",
+          "isRequired": false,
+          "format": "string",
+          "default": "https://api.shotfly.dev"
+        }
+      ]
+    }
+  ]
+}

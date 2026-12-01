@@ -1,0 +1,18 @@
+{
+  "name": "shotfly",
+  "owner": {
+    "name": "Shotfly",
+    "email": "support@shotfly.dev",
+    "url": "https://shotfly.dev"
+  },
+  "description": "Shotfly plugins for Claude Code.",
+  "plugins": [
+    {
+      "name": "shotfly",
+      "source": "./",
+      "description": "Website screenshots for AI agents: the Shotfly skill and MCP server. Failed captures, bot challenges and blank pages are never billed.",
+      "category": "development",
+      "homepage": "https://shotfly.dev/docs/skills"
+    }
+  ]
+}
